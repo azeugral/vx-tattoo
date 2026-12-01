@@ -1,4 +1,4 @@
-@font-face{font-family:"Grenze Gotisch";src:url(../fonts/grenze-gotisch.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Pirata One";src:url(../fonts/pirata-one.woff2) format("woff2");font-weight:400 700;font-display:swap}
 @font-face{font-family:"Antonio";src:url(../fonts/antonio.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Manrope";src:url(../fonts/manrope-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Manrope";src:url(../fonts/manrope-600.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -9,7 +9,7 @@
   --vio:#5d16ad;--vio2:#7a2fd6;--vio3:#b48cf2;--vinho:#5c0f1f;
   --ease:cubic-bezier(.16,.84,.32,1);
   --g:clamp(16px,4vw,56px);
-  --got:"Grenze Gotisch",Georgia,serif;--cond:"Antonio","Arial Narrow",sans-serif;--sans:"Manrope",system-ui,sans-serif;
+  --got:"Pirata One",Georgia,serif;--cond:"Antonio","Arial Narrow",sans-serif;--sans:"Manrope",system-ui,sans-serif;
   --fv-a:93,22,173;--fv-b:92,15,31;
 }
 *,*::before,*::after{box-sizing:border-box}
